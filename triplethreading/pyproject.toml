@@ -1,0 +1,24 @@
+[project]
+name = "triplethreading"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "triplethreading", email = "triplethreading@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.maturin]
+module-name = "triplethreading._core"
+python-packages = ["triplethreading"]
+python-source = "src"
+
+[tool.uv.workspace]
+members = [
+    "differential",
+]
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
